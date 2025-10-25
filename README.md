@@ -8,6 +8,8 @@ Scapy is a powerful interactive packet manipulation tool. It is written in pytho
 Similar to any other port scanning tools, it performs a systematic examination of all opened ports for potential vulnerabilities. However, what makes this different is that Scapy, being a powerful manipulation library in python, is used to create and send unique network packets. It offers a versatile and configurable method for doing network reconnaissance and security analysis.
 
 ### Demonstration Recordings
+*(Kindly note that this project was a group effort completed through collaborative work.)*
+
 https://github.com/user-attachments/assets/8e47567a-e70a-4bfd-971d-1d503b6f9f01
 
 https://github.com/user-attachments/assets/88ac9445-d8aa-4c15-9cf0-43d21ccf5822
